@@ -255,6 +255,18 @@ Built an end-to-end data engineering solution demonstrating batch and streaming 
 
 The project brings together data engineering technologies and concepts commonly used in modern cloud-based data platforms.
 
+## Power BI Dashboard – Batch Analytics
+
+The batch analytics dashboard provides insights into customer activity, orders, product performance, and purchasing patterns.
+
+### Dashboard Overview
+
+![Batch Dashboard Overview](powerbi/batch_dashboard_overview.png)
+
+### Dashboard Details
+
+![Batch Dashboard Details](powerbi/batch_dashboard_details.png)
+
 ## Author
 
 **Kalpana Pandit**
