@@ -51,6 +51,29 @@ Refer to the `architecture/` folder for architecture and data model diagrams.
 | Power BI | Interactive dashboards |
 | Git & GitHub | Version control |
 
+
+## Dataset
+
+This project uses the Instacart Market Basket Analysis dataset.
+
+**Source:** [Kaggle – Instacart Market Basket Analysis](https://www.kaggle.com/competitions/instacart-market-basket-analysis/data)
+
+The dataset contains six CSV files:
+
+- orders.csv
+- order_products__prior.csv
+- order_products__train.csv
+- products.csv
+- aisles.csv
+- departments.csv
+The raw dataset files are not stored in this repository. Users can download them directly from Kaggle.
+### Data Ingestion
+
+1. Download the dataset from Kaggle.
+2. Upload the CSV files to the project's AWS S3 raw zone.
+3. Ingest the data into Databricks using Apache Spark.
+4. Transform the data through Bronze, Silver and Gold layers.
+   
 ## Batch Data Engineering Pipeline
 
 The batch pipeline processes historical Instacart datasets using the Medallion architecture.
@@ -77,10 +100,6 @@ Created analytical tables for reporting:
 - `fact_order_products`
 
 These tables form the basis of the Power BI batch analytics dashboard.
-
-## Real-Time Streaming Pipeline
-
-The streaming pipeline simulates real-time order events and processes them through Kafka, AWS S3 and Databricks.
 
 ### Event Generation
 - Generated synthetic order events using Python Faker.
@@ -118,10 +137,6 @@ Important SCD Type 2 columns include:
 - `is_current`
 - `is_deleted`
 - `event_version`
-
-## Power BI Dashboards
-
-Two separate dashboards were developed to analyze batch and streaming data.
 
 ### Batch Analytics Dashboard
 Focuses on historical order and product analytics using Gold dimensional and fact tables.
@@ -255,17 +270,27 @@ Built an end-to-end data engineering solution demonstrating batch and streaming 
 
 The project brings together data engineering technologies and concepts commonly used in modern cloud-based data platforms.
 
-## Power BI Dashboard – Batch Analytics
+## Power BI Dashboards
+
+Two separate dashboards were developed to analyze batch and streaming data.
+
+### Batch Analytics Dashboard
 
 The batch analytics dashboard provides insights into customer activity, orders, product performance, and purchasing patterns.
 
-### Dashboard Overview
-
 ![Batch Dashboard Overview](powerbi/batch_dashboard_overview.png)
 
-### Dashboard Details
-
 ![Batch Dashboard Details](powerbi/batch_dashboard_details.png)
+
+### Streaming CDC Analytics Dashboard
+
+The streaming dashboard analyzes:
+- Total events
+- INSERT, UPDATE and DELETE event counts
+- Current and deleted orders
+- Current versus historical versions
+- CDC events by operation
+- Order history details
 
 ## Author
 
