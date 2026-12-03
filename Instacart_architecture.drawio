@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Pq-c1pVFcjsiK_02cDGJ">
+    <mxGraphModel dx="1094" dy="1763" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="105" width="1130" x="30" y="-5" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="135" width="190" x="25" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="135" width="190" x="25" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Kaggle CSV&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="45" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Python Faker&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="315" width="260" x="570" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Bronze&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="625" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Silver&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="625" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Gold&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="625" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;Data Source&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="50" y="27.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;strong&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;Databricks Medallion Architecture&lt;/font&gt;&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="590" y="22.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Real Time Ingestion&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="40" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Batch Ingestion&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="45" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;Data Ingestion&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42.5" width="180" x="290" y="27.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=default;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;AWS S3&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Raw CSV Files&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="190" x="283" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=default;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Apache Kafka&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Streaming Events&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="190" x="280" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="315" width="260" x="900" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;strong&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;AWS S3&amp;nbsp;&lt;/font&gt;&lt;/strong&gt;&lt;div&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;Delta Storage&lt;/font&gt;&lt;/strong&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="920" y="17.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Bronze&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="955" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;Silver&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="950" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="mgaKqE-8MOswnzzKd8RN-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;Gold&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="955" y="375" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

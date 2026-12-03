@@ -1,0 +1,11 @@
+*.pbix
+archive (1)/
+aws/
+awscliv2.zip
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.aws/
